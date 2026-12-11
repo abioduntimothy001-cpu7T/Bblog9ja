@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BBLOG9JA - Nigerian News & Entertainment</title>
+<meta name="description" content="BBLOG9JA brings you Nigerian news, entertainment and trending stories.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f5f6f8;color:#171717}
+header{background:#101827;color:white;padding:20px 5%}
+.logo{font-size:30px;font-weight:900;color:#ffbd35}
+.logo span{color:white}
+.tagline{font-size:12px;color:#ccc;margin-top:5px}
+nav{background:#182438;padding:14px 5%;display:flex;gap:23px;overflow-x:auto}
+nav a{color:white;text-decoration:none;font-size:14px;white-space:nowrap}
+nav a:hover{color:#ffbd35}
+.breaking{background:#d71920;color:white;padding:12px 5%;font-weight:bold}
+.breaking span{background:white;color:#d71920;padding:5px 9px;margin-right:10px}
+.container{max-width:1150px;margin:25px auto;padding:0 18px}
+.section-title{font-size:23px;border-left:5px solid #e6a400;padding-left:12px;margin:25px 0 18px}
+.hero{background:#182438;color:white;border-radius:10px;padding:35px 25px;margin-bottom:25px}
+.hero h1{font-size:35px;margin-bottom:12px}
+.hero p{color:#ddd;line-height:1.6}
+.hero button{background:#ffbd35;border:0;padding:12px 20px;margin-top:18px;font-weight:bold;border-radius:5px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:white;border-radius:9px;overflow:hidden;box-shadow:0 2px 8px #00000010}
+.card img{width:100%;height:180px;object-fit:cover;background:#ddd}
+.card-content{padding:16px}
+.category{color:#c18a00;font-size:11px;font-weight:bold;text-transform:uppercase}
+.card h3{font-size:18px;margin:10px 0;line-height:1.4}
+.card p{font-size:13px;color:#666;line-height:1.6}
+.meta{font-size:11px;color:#999;margin-top:12px}
+.search{width:100%;padding:14px;border:1px solid #ddd;border-radius:7px;margin:15px 0;font-size:15px}
+.admin{background:#182438;color:white;padding:25px;border-radius:9px;margin:35px 0}
+.admin button{padding:12px 18px;border:0;border-radius:5px;background:#ffbd35;font-weight:bold;margin-top:12px}
+footer{background:#101827;color:white;text-align:center;padding:35px 15px;margin-top:45px}
+footer p{color:#aaa;font-size:13px;margin-top:10px}
+@media(max-width:700px){
+.grid{grid-template-columns:1fr}
+.hero h1{font-size:27px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">BBLOG<span>9JA</span></div>
+<div class="tagline">YOUR SOURCE FOR NEWS, ENTERTAINMENT & TRENDS</div>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#news">Latest News</a>
+<a href="#entertainment">Entertainment</a>
+<a href="#trending">Trending</a>
+<a href="#admin">Admin</a>
+</nav>
+
+<div class="breaking">
+<span>BREAKING</span>
+Welcome to BBLOG9JA — Your Nigerian News Destination!
+</div>
+
+<main class="container">
+
+<section class="hero">
+<h1>Stay Informed. Stay Trending.</h1>
+<p>Your daily destination for Nigerian news, entertainment, celebrity stories and the latest happenings around the world.</p>
+<button onclick="document.getElementById('news').scrollIntoView()">Explore Latest Stories</button>
+</section>
+
+<input class="search" id="search" placeholder="Search news and entertainment..." oninput="filterArticles()">
+
+<h2 class="section-title" id="news">Latest Stories</h2>
+<div class="grid" id="articles">
+
+<article class="card">
+<img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=700" alt="News">
+<div class="card-content">
+<div class="category">NIGERIAN NEWS</div>
+<h3>Welcome to the BBLOG9JA Newsroom</h3>
+<p>Your platform for following important developments across Nigeria.</p>
+<div class="meta">BBLOG9JA · Featured</div>
+</div>
+</article>
+
+<article class="card" id="entertainment">
+<img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=700" alt="Entertainment">
+<div class="card-content">
+<div class="category">ENTERTAINMENT</div>
+<h3>Discover the Latest in Nigerian Entertainment</h3>
+<p>Music, celebrities, movies and the stories everyone is talking about.</p>
+<div class="meta">BBLOG9JA · Entertainment</div>
+</div>
+</article>
+
+<article class="card" id="trending">
+<img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=700" alt="Trending">
+<div class="card-content">
+<div class="category">TRENDING</div>
+<h3>What's Trending in Nigeria Today?</h3>
+<p>Stay connected to conversations and interesting stories.</p>
+<div class="meta">BBLOG9JA · Trending</div>
+</div>
+</article>
+
+</div>
+
+<section class="admin" id="admin">
+<h2>BBLOG9JA Admin Centre</h2>
+<p>Manage your publication and prepare articles for review.</p>
+<button onclick="alert('Admin publishing tools will be connected in the next development stage.')">Open Admin Dashboard</button>
+</section>
+
+</main>
+
+<footer>
+<div class="logo">BBLOG<span>9JA</span></div>
+<p>Your source for Nigerian news, entertainment and trending stories.</p>
+<p>© 2026 BBLOG9JA. All rights reserved.</p>
+</footer>
+
+<script>
+function filterArticles(){
+const query=document.getElementById('search').value.toLowerCase();
+document.querySelectorAll('.card').forEach(card=>{
+card.style.display=card.innerText.toLowerCase().includes(query)?'block':'none';
+});
+}
+</script>
+
+</body>
+</html>
