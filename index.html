@@ -5,50 +5,70 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>BBLOG9JA - Nigerian News & Entertainment</title>
-<meta name="description" content="BBLOG9JA brings you Nigerian news, entertainment and trending stories.">
+<meta name="description" content="BBLOG9JA - Your source for Nigerian news, entertainment and trending stories.">
+
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;background:#f5f6f8;color:#171717}
-header{background:#101827;color:white;padding:20px 5%}
+body{font-family:Arial,sans-serif;background:#f4f5f7;color:#222}
+header{background:#101827;color:white;padding:22px 5%}
 .logo{font-size:30px;font-weight:900;color:#ffbd35}
 .logo span{color:white}
 .tagline{font-size:12px;color:#ccc;margin-top:5px}
-nav{background:#182438;padding:14px 5%;display:flex;gap:23px;overflow-x:auto}
-nav a{color:white;text-decoration:none;font-size:14px;white-space:nowrap}
+nav{background:#182438;padding:14px 5%;display:flex;gap:22px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-weight:bold;font-size:14px}
 nav a:hover{color:#ffbd35}
 .breaking{background:#d71920;color:white;padding:12px 5%;font-weight:bold}
 .breaking span{background:white;color:#d71920;padding:5px 9px;margin-right:10px}
-.container{max-width:1150px;margin:25px auto;padding:0 18px}
-.section-title{font-size:23px;border-left:5px solid #e6a400;padding-left:12px;margin:25px 0 18px}
-.hero{background:#182438;color:white;border-radius:10px;padding:35px 25px;margin-bottom:25px}
+.container{max-width:1150px;margin:25px auto;padding:0 15px}
+.section-title{font-size:23px;border-left:5px solid #ffbd35;padding-left:12px;margin:30px 0 18px}
+.hero{background:#182438;color:white;border-radius:9px;padding:35px 25px;margin-bottom:25px}
 .hero h1{font-size:35px;margin-bottom:12px}
-.hero p{color:#ddd;line-height:1.6}
-.hero button{background:#ffbd35;border:0;padding:12px 20px;margin-top:18px;font-weight:bold;border-radius:5px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.card{background:white;border-radius:9px;overflow:hidden;box-shadow:0 2px 8px #00000010}
-.card img{width:100%;height:180px;object-fit:cover;background:#ddd}
+.hero p{color:#ddd;line-height:1.6;margin-bottom:18px}
+button{cursor:pointer}
+.hero button,.generate-btn{background:#ffbd35;border:0;padding:13px 22px;font-weight:bold;border-radius:5px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:white;border-radius:9px;overflow:hidden;box-shadow:0 2px 9px #0001}
+.card img{width:100%;height:180px;object-fit:cover}
 .card-content{padding:16px}
-.category{color:#c18a00;font-size:11px;font-weight:bold;text-transform:uppercase}
-.card h3{font-size:18px;margin:10px 0;line-height:1.4}
+.category{color:#c18a00;font-size:11px;font-weight:bold}
+.card h3{font-size:18px;margin:10px 0}
 .card p{font-size:13px;color:#666;line-height:1.6}
 .meta{font-size:11px;color:#999;margin-top:12px}
-.search{width:100%;padding:14px;border:1px solid #ddd;border-radius:7px;margin:15px 0;font-size:15px}
+.search{width:100%;padding:14px;border:1px solid #ccc;border-radius:6px;margin:15px 0}
 .admin{background:#182438;color:white;padding:25px;border-radius:9px;margin:35px 0}
-.admin button{padding:12px 18px;border:0;border-radius:5px;background:#ffbd35;font-weight:bold;margin-top:12px}
-footer{background:#101827;color:white;text-align:center;padding:35px 15px;margin-top:45px}
+.admin h2{margin-bottom:10px}
+.admin p{color:#ccc;line-height:1.6}
+.admin label{display:block;margin:17px 0 7px;font-weight:bold}
+.admin input,.admin select,.admin textarea{width:100%;padding:13px;border:1px solid #ccc;border-radius:5px;font-size:15px;color:#222}
+.admin textarea{min-height:100px;resize:vertical}
+.generate-btn{margin-top:18px;width:100%;font-size:16px}
+.generate-btn:disabled{opacity:.6;cursor:wait}
+#status{margin-top:15px;color:#ffbd35;line-height:1.5}
+#draft{display:none;background:white;color:#222;padding:20px;border-radius:8px;margin-top:20px}
+#draft h3{margin-bottom:12px}
+#draftArticle{white-space:pre-wrap;line-height:1.7;font-size:15px}
+.draft-label{color:#b47b00;font-weight:bold;margin-bottom:12px}
+.copy-btn{background:#182438;color:white;padding:12px 18px;border:0;border-radius:5px;margin-top:15px}
+footer{background:#101827;color:white;text-align:center;padding:30px 15px;margin-top:40px}
 footer p{color:#aaa;font-size:13px;margin-top:10px}
 @media(max-width:700px){
 .grid{grid-template-columns:1fr}
 .hero h1{font-size:27px}
+nav{gap:14px}
 }
 </style>
 </head>
+
 <body>
 
 <header>
 <div class="logo">BBLOG<span>9JA</span></div>
-<div class="tagline">YOUR SOURCE FOR NEWS, ENTERTAINMENT & TRENDS</div>
+<div class="tagline">YOUR SOURCE FOR NEWS, ENTERTAINMENT & TRENDING STORIES</div>
 </header>
+
+<div class="breaking">
+<span>BREAKING</span> Welcome to BBLOG9JA Newsroom
+</div>
 
 <nav>
 <a href="#">Home</a>
@@ -58,50 +78,48 @@ footer p{color:#aaa;font-size:13px;margin-top:10px}
 <a href="#admin">Admin</a>
 </nav>
 
-<div class="breaking">
-<span>BREAKING</span>
-Welcome to BBLOG9JA — Your Nigerian News Destination!
-</div>
-
 <main class="container">
 
 <section class="hero">
 <h1>Stay Informed. Stay Trending.</h1>
-<p>Your daily destination for Nigerian news, entertainment, celebrity stories and the latest happenings around the world.</p>
-<button onclick="document.getElementById('news').scrollIntoView()">Explore Latest Stories</button>
+<p>Your daily destination for Nigerian news, entertainment, technology and trending stories.</p>
+<button onclick="document.getElementById('admin').scrollIntoView({behavior:'smooth'})">
+Open AI Newsroom
+</button>
 </section>
 
-<input class="search" id="search" placeholder="Search news and entertainment..." oninput="filterArticles()">
+<input class="search" id="search" placeholder="Search BBLOG9JA articles..." oninput="filterArticles()">
 
-<h2 class="section-title" id="news">Latest Stories</h2>
+<h2 class="section-title" id="news">Latest News</h2>
+
 <div class="grid" id="articles">
 
 <article class="card">
-<img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=700" alt="News">
+<img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800" alt="News">
 <div class="card-content">
 <div class="category">NIGERIAN NEWS</div>
 <h3>Welcome to the BBLOG9JA Newsroom</h3>
-<p>Your platform for following important developments across Nigeria.</p>
+<p>Your platform for following important developments in Nigeria and around the world.</p>
 <div class="meta">BBLOG9JA · Featured</div>
 </div>
 </article>
 
 <article class="card" id="entertainment">
-<img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=700" alt="Entertainment">
+<img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=800" alt="Entertainment">
 <div class="card-content">
 <div class="category">ENTERTAINMENT</div>
-<h3>Discover the Latest in Nigerian Entertainment</h3>
-<p>Music, celebrities, movies and the stories everyone is talking about.</p>
+<h3>Discover Nigerian Entertainment</h3>
+<p>Music, celebrities, movies and the stories shaping entertainment.</p>
 <div class="meta">BBLOG9JA · Entertainment</div>
 </div>
 </article>
 
 <article class="card" id="trending">
-<img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=700" alt="Trending">
+<img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?w=800" alt="Trending">
 <div class="card-content">
 <div class="category">TRENDING</div>
 <h3>What's Trending in Nigeria Today?</h3>
-<p>Stay connected to conversations and interesting stories.</p>
+<p>Stay connected to conversations and interesting developments.</p>
 <div class="meta">BBLOG9JA · Trending</div>
 </div>
 </article>
@@ -109,9 +127,49 @@ Welcome to BBLOG9JA — Your Nigerian News Destination!
 </div>
 
 <section class="admin" id="admin">
-<h2>BBLOG9JA Admin Centre</h2>
-<p>Manage your publication and prepare articles for review.</p>
-<button onclick="alert('Admin publishing tools will be connected in the next development stage.')">Open Admin Dashboard</button>
+
+<h2>BBLOG9JA AI Admin Centre</h2>
+<p>Generate news articles with your AI newsroom. Review every article before publication.</p>
+
+<form id="newsForm">
+
+<label for="topic">What news should the AI write about?</label>
+<input id="topic" type="text" placeholder="Enter your news topic..." required>
+
+<label for="country">Country</label>
+<input id="country" type="text" value="Nigeria" required>
+
+<label for="category">News Category</label>
+<select id="category">
+<option value="News">Nigerian News</option>
+<option value="Entertainment">Entertainment</option>
+<option value="Trending">Trending</option>
+<option value="Technology">Technology</option>
+</select>
+
+<label for="tone">Writing Tone</label>
+<select id="tone">
+<option value="Professional">Professional</option>
+<option value="Conversational">Conversational</option>
+<option value="Journalistic">Journalistic</option>
+<option value="Investigative">Investigative</option>
+</select>
+
+<button class="generate-btn" id="generateBtn" type="submit">
+GENERATE NEWS ARTICLE
+</button>
+
+</form>
+
+<div id="status" role="status"></div>
+
+<div id="draft">
+<div class="draft-label">AI-GENERATED DRAFT · NOT PUBLISHED</div>
+<h3 id="draftTitle"></h3>
+<div id="draftArticle"></div>
+<button class="copy-btn" onclick="copyDraft()">COPY ARTICLE</button>
+</div>
+
 </section>
 
 </main>
@@ -123,12 +181,97 @@ Welcome to BBLOG9JA — Your Nigerian News Destination!
 </footer>
 
 <script>
+
+const API_URL = "https://bblog9ja-api.abioduntimothy001.workers.dev/api/generate";
+
 function filterArticles(){
-const query=document.getElementById('search').value.toLowerCase();
-document.querySelectorAll('.card').forEach(card=>{
-card.style.display=card.innerText.toLowerCase().includes(query)?'block':'none';
+const query=document.getElementById("search").value.toLowerCase();
+document.querySelectorAll("#articles .card").forEach(card=>{
+card.style.display=card.innerText.toLowerCase().includes(query)?"block":"none";
 });
 }
+
+document.getElementById("newsForm").addEventListener("submit",async function(e){
+
+e.preventDefault();
+
+const topic=document.getElementById("topic").value.trim();
+const country=document.getElementById("country").value.trim();
+const category=document.getElementById("category").value;
+const tone=document.getElementById("tone").value;
+
+const status=document.getElementById("status");
+const button=document.getElementById("generateBtn");
+const draft=document.getElementById("draft");
+
+if(!topic){
+status.textContent="Please enter a news topic.";
+return;
+}
+
+button.disabled=true;
+button.textContent="AI IS GENERATING...";
+status.textContent="Connecting to BBLOG9JA AI Newsroom...";
+draft.style.display="none";
+
+try{
+
+const response=await fetch(API_URL,{
+method:"POST",
+headers:{
+"Content-Type":"application/json"
+},
+body:JSON.stringify({
+topic:topic,
+country:country,
+category:category,
+tone:tone
+})
+});
+
+const data=await response.json();
+
+if(!response.ok || !data.success){
+throw new Error(data.error || "Article generation failed.");
+}
+
+if(!data.article){
+throw new Error("The AI returned no article. Please try again.");
+}
+
+document.getElementById("draftTitle").textContent=topic;
+document.getElementById("draftArticle").textContent=data.article;
+
+draft.style.display="block";
+
+status.textContent="SUCCESS! Your article has been generated. It is saved here as a draft for your review.";
+
+}catch(error){
+
+status.textContent="ERROR: "+error.message;
+
+}finally{
+
+button.disabled=false;
+button.textContent="GENERATE NEWS ARTICLE";
+
+}
+
+});
+
+function copyDraft(){
+const article=document.getElementById("draftArticle").innerText;
+if(navigator.clipboard && navigator.clipboard.writeText){
+navigator.clipboard.writeText(article).then(()=>{
+document.getElementById("status").textContent="Article copied successfully.";
+}).catch(()=>{
+document.getElementById("status").textContent="Copy unavailable. Please select the article text manually.";
+});
+}else{
+document.getElementById("status").textContent="Please select and copy the article text manually.";
+}
+}
+
 </script>
 
 </body>
